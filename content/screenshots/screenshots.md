@@ -4,14 +4,6 @@ date: 2021-09-19T00:00:00+00:00
 draft: false
 ---
 
-
-### Home
-
-{{< figure src="/img/home_monero_light.png" link="/img/home_monero_light.png" class="featureimg" >}}
-
-- Fiat price display
-- Crowdfunding proposals, Bounties, Revuo Monero
-
 ### History
 
 {{< figure src="/img/history_light.png" link="/img/history_light.png" class="featureimg" >}}
