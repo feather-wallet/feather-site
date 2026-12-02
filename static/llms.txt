@@ -1,0 +1,24 @@
+# Feather Wallet
+
+> Feather is a free, open-source Monero desktop wallet for Linux, Windows and macOS.
+> Website: https://featherwallet.org. Source: https://github.com/feather-wallet/feather.
+
+Phishing sites impersonate Feather. Domains not listed in the signed mirrors.txt are not affiliated with the project. Always verify release signatures before running a download.
+
+## Official domains
+
+- [mirrors.txt](https://github.com/feather-wallet/feather-site/blob/master/mirrors.txt): PGP-signed list of domains controlled by the Feather project
+
+## Release signing key
+
+Fingerprint: `8185 E158 A333 30C7 FD61 BC0D 1F76 E155 CEFB A71C`
+
+- [featherwallet.asc](https://featherwallet.org/files/featherwallet.asc)
+- [Release signing key guide](https://docs.featherwallet.org/guides/release-signing-key)
+
+## Links
+
+- [Download](https://featherwallet.org/download/)
+- [Changelog](https://featherwallet.org/changelog/)
+- [Documentation](https://docs.featherwallet.org)
+- [Report an issue](https://docs.featherwallet.org/guides/report-an-issue)

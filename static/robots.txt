@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://featherwallet.org/sitemap.xml
+Sitemap: https://docs.featherwallet.org/sitemap.xml
